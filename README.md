@@ -1,2 +1,3 @@
 # fictional-giggle
-Create a code for a new social platform
+create code for # fictional-giggle as a site that has
+jokes and funny pictures
